@@ -12,12 +12,12 @@
 
     <StackPanel Spacing="6">
       <TextBlock Text="Username" FontWeight="SemiBold" />
-      <TextBox Text="{Binding Username, Mode=TwoWay}" Watermark="2+ characters" />
+      <TextBox Text="{Binding Username, Mode=TwoWay}" PlaceholderText="2+ characters" />
     </StackPanel>
 
     <StackPanel Spacing="6">
       <TextBlock Text="Email" FontWeight="SemiBold" />
-      <TextBox Text="{Binding Email, Mode=TwoWay}" Watermark="name@example.com" />
+      <TextBox Text="{Binding Email, Mode=TwoWay}" PlaceholderText="name@example.com" />
     </StackPanel>
 
     <TextBlock Text="{Binding HasErrorsSummary}" FontSize="13" />

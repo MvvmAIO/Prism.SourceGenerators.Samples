@@ -12,12 +12,12 @@
 
     <StackPanel Spacing="6">
       <TextBlock Text="Name" FontWeight="SemiBold" />
-      <TextBox Text="{Binding Name, Mode=TwoWay}" Watermark="3–20 characters" />
+      <TextBox Text="{Binding Name, Mode=TwoWay}" PlaceholderText="3–20 characters" />
     </StackPanel>
 
     <StackPanel Spacing="6">
       <TextBlock Text="Age" FontWeight="SemiBold" />
-      <TextBox Text="{Binding Age, Mode=TwoWay}" Watermark="1–120" />
+      <TextBox Text="{Binding Age, Mode=TwoWay}" PlaceholderText="1–120" />
     </StackPanel>
 
     <TextBlock Text="{Binding HasErrorsSummary}" FontSize="13" />

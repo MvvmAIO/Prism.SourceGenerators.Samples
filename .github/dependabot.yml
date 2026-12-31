@@ -11,6 +11,11 @@ updates:
       time: "09:00"
       timezone: "Asia/Shanghai"
     open-pull-requests-limit: 10
+    groups:
+      avalonia:
+        patterns:
+          - "Avalonia"
+          - "Avalonia.*"
     ignore:
       - dependency-name: "Prism.Core"
       - dependency-name: "Prism.DryIoc.Avalonia"
