@@ -12,15 +12,15 @@
 
   <ItemGroup>
     <PackageReference Include="Prism.DryIoc.Avalonia" Version="8.1.97.11073" />
-    <PackageReference Include="Tmds.DBus.Protocol" Version="0.95.1" />
-    <PackageReference Include="MvvmAIO.Prism.Bcl.Commands" Version="0.8.1" />
-    <PackageReference Include="Avalonia" Version="12.0.5" />
-    <PackageReference Include="Avalonia.Desktop" Version="12.0.5" />
-    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.0.5" />
+    <PackageReference Include="Tmds.DBus.Protocol" Version="0.95.2" />
+    <PackageReference Include="Avalonia" Version="12.2.2" />
+    <PackageReference Include="Avalonia.Desktop" Version="12.2.2" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.2.2" />
     <PackageReference Include="Prism.Core" Version="8.1.97" />
   </ItemGroup>
 
   <ItemGroup Condition="'$(UseLocalPrismSourceGenerators)' == 'true'">
+    <ProjectReference Include="$(PrismSourceGeneratorsRepoRoot)/Prism.Bcl.Commands/Prism.Bcl.Commands.csproj" />
     <ProjectReference Include="$(PrismSourceGeneratorsRepoRoot)/Prism.SourceGenerators.Core/Prism.SourceGenerators.Core.csproj" />
     <ProjectReference Include="$(PrismSourceGeneratorsRepoRoot)/Prism.SourceGenerators.Roslyn4120/Prism.SourceGenerators.Roslyn4120.csproj">
       <OutputItemType>Analyzer</OutputItemType>
@@ -28,10 +28,8 @@
     </ProjectReference>
   </ItemGroup>
   <ItemGroup Condition="'$(UseLocalPrismSourceGenerators)' != 'true'">
-    <PackageReference Include="MvvmAIO.Prism.SourceGenerators" Version="0.8.1">
-      <PrivateAssets>all</PrivateAssets>
-      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
-    </PackageReference>
+    <PackageReference Include="MvvmAIO.Prism.Bcl.Commands" Version="0.8.1" />
+    <PackageReference Include="MvvmAIO.Prism.SourceGenerators" Version="0.8.1" />
   </ItemGroup>
 
 </Project>
